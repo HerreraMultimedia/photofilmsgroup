@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photofilms Group | Photo & Film Production Boston</title>
+    <!-- Google Fonts: Montserrat (Similar a Phenomena) -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandGreen: '#009B78',
+                        brandBlack: '#000000',
+                        brandGray: '#C1C1C1',
+                        brandWhite: '#EFEFEF',
+                    },
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-effect {
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body class="bg-brandWhite text-brandBlack font-sans">
+
+    <!-- Navegación -->
+    <nav class="fixed w-full z-50 glass-effect text-brandWhite border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-black tracking-tighter">
+                <a href="#inicio"><img src="img/Logotipo blanco.png" alt="logo Photofilms Group" width="200"></a>
+            </div>
+            <div class="hidden md:flex items-center space-x-8 text-sm font-medium uppercase tracking-widest">
+                <a href="#inicio" class="hover:text-brandGreen transition">Inicio</a>
+                <a href="#nosotros" class="hover:text-brandGreen transition">Nosotros</a>
+                <a href="#servicios" class="hover:text-brandGreen transition">Servicios</a>
+                <a href="#proceso" class="hover:text-brandGreen transition">Proceso</a>
+                <a href="#contacto" class="bg-brandGreen px-4 py-2 rounded text-white hover:bg-opacity-80 transition">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="relative h-screen flex items-center justify-center bg-brandBlack overflow-hidden">
+        <div class="absolute inset-0 opacity-50">
+            <img src="img/hero-bg.png" alt="Photography background" class="w-full h-full object-cover">
+        </div>
+        <div class="relative z-10 text-center px-4">
+            <h1 class="text-5xl md:text-8xl font-black text-brandWhite mb-4 leading-none">
+                TURNING MOMENTS <br> INTO <span class="text-brandGreen">VISUALS</span>
+            </h1>
+            <p class="text-brandGray text-lg md:text-xl max-w-2xl mx-auto mb-8 font-light uppercase tracking-widest">
+                Events | Promotions | Visual Stories
+            </p>
+            <a href="https://wa.me/18573008708?text=Hola,%20me%20interesa%20el%20servicio%20de..." 
+               class="inline-block bg-brandGreen text-white px-10 py-4 rounded-full font-bold uppercase tracking-widest hover:scale-105 hover:bg-opacity-80 transition-transform shadow-lg">
+                Reserva una sesión
+            </a>
+        </div>
+    </section>
+
+    <!-- Sobre el Negocio -->
+    <section id="nosotros" class="py-24 px-6 bg-brandBlack text-brandWhite">
+        <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-brandGreen font-bold uppercase tracking-widest mb-2">Sobre Photofilms Group</h2>
+                <h3 class="text-4xl font-bold mb-6">Expertos en Narrativa Visual</h3>
+                <p class="text-brandGray leading-relaxed mb-6">
+                    Somos una productora audiovisual basada en Boston, dedicada a capturar la esencia de cada momento. No solo tomamos fotos o grabamos videos; construimos historias visuales duraderas. 
+                </p>
+                <div class="flex gap-4">
+                    <a href="https://www.instagram.com/photofilmsgroup/" target="_blank" class="text-brandGreen font-bold border-b border-brandGreen">Síguenos en Instagram →</a>
+                </div>
+            </div>
+            <div class="grid grid-cols-2 gap-4 flex items-center">
+                <img src="img/about-1.jpg" alt="Trabajo 1" class="rounded-lg shadow-2xl mt-8">
+                <img src="img/about-2.jpg" alt="Trabajo 2" class="rounded-lg shadow-2xl mt-8">
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="py-24 px-6">
+        <div class="max-w-7xl mx-auto text-center mb-16">
+            <h2 class="text-3xl md:text-5xl font-black uppercase tracking-tighter">Nuestros <span class="text-brandGreen">Servicios</span></h2>
+        </div>
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-8">
+            <!-- Servicio 1 -->
+            <div class="bg-white p-10 border-t-4 border-brandGreen shadow-sm hover:shadow-xl transition">
+                <div class="text-4xl mb-4">📸</div>
+                <h4 class="text-xl font-bold mb-4 uppercase">Fotografía de Eventos</h4>
+                <p class="text-gray-600 text-sm">Cobertura completa para bodas, celebraciones privadas y galas sociales.</p>
+            </div>
+            <!-- Servicio 2 -->
+            <div class="bg-white p-10 border-t-4 border-brandGreen shadow-sm hover:shadow-xl transition">
+                <div class="text-4xl mb-4">🎥</div>
+                <h4 class="text-xl font-bold mb-4 uppercase">Videos Profesionales</h4>
+                <p class="text-gray-600 text-sm">Producción cinematográfica, comerciales y contenido para redes sociales.</p>
+            </div>
+            <!-- Servicio 3 -->
+            <div class="bg-white p-10 border-t-4 border-brandGreen shadow-sm hover:shadow-xl transition">
+                <div class="text-4xl mb-4">🏢</div>
+                <h4 class="text-xl font-bold mb-4 uppercase">Eventos Corporativos</h4>
+                <p class="text-gray-600 text-sm">Registro profesional para empresas, conferencias y lanzamientos de marca.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería (Trabajos realizados) -->
+    <section class="bg-brandBlack py-12 px-2">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-2">
+            <img src="img/portfolio-1.jpg" alt="Portfolio" class="w-full h-64 object-cover filter grayscale hover:grayscale-0 transition duration-500">
+            <img src="img/portfolio-2.jpg" alt="Portfolio" class="w-full h-64 object-cover filter grayscale hover:grayscale-0 transition duration-500">
+            <img src="img/portfolio-3.jpg" alt="Portfolio" class="w-full h-64 object-cover filter grayscale hover:grayscale-0 transition duration-500">
+            <img src="img/portfolio-4.jpg" alt="Portfolio" class="w-full h-64 object-cover filter grayscale hover:grayscale-0 transition duration-500">
+        </div>
+    </section>
+
+    <!-- Proceso -->
+    <section id="proceso" class="py-24 px-6 bg-brandWhite">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-black mb-12 uppercase">¿Cómo trabajamos?</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <span class="text-6xl font-black text-brandGray/30 block mb-4">01</span>
+                    <h5 class="font-bold mb-2">Consulta</h5>
+                    <p class="text-sm text-gray-500">Definimos tus necesidades y el estilo visual del proyecto.</p>
+                </div>
+                <div>
+                    <span class="text-6xl font-black text-brandGray/30 block mb-4">02</span>
+                    <h5 class="font-bold mb-2">Producción</h5>
+                    <p class="text-sm text-gray-500">Sesión de fotografía o filmación con equipo de alta gama.</p>
+                </div>
+                <div>
+                    <span class="text-6xl font-black text-brandGray/30 block mb-4">03</span>
+                    <h5 class="font-bold mb-2">Entrega</h5>
+                    <p class="text-sm text-gray-500">Edición profesional y entrega de materiales listos para usar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contacto -->
+    <footer id="contacto" class="bg-brandBlack text-brandWhite py-20 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start border-b border-brandGray/20 pb-12 mb-12">
+            <div class="mb-10 md:mb-0">
+                <h2 class="text-4xl font-black mb-6">¿Listo para crear algo <span class="text-brandGreen">increíble</span>?</h2>
+                <p class="text-brandGray mb-8">Boston, USA | Cobertura nacional e internacional.</p>
+                <div class="space-y-4">
+                    <a href="mailto:photofilmsgroup4@gmail.com" class="block text-xl hover:text-brandGreen transition">photofilmsgroup4@gmail.com</a>
+                    <a href="tel:+18573008708" class="block text-xl hover:text-brandGreen transition">+1 (857) 300-8708</a>
+                </div>
+            </div>
+            <div class="flex flex-col gap-4 w-full md:w-auto">
+                <a href="https://wa.me/18573008708?text=Hola,%20me%20interesa%20el%20servicio%20de..." class="bg-brandGreen text-center py-4 px-8 font-bold rounded">WHATSAPP</a>
+                <a href="https://www.instagram.com/photofilmsgroup/" class="border border-brandWhite text-center py-4 px-8 font-bold rounded hover:bg-brandWhite hover:text-brandBlack transition">INSTAGRAM</a>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto flex justify-between text-xs text-brandGray uppercase tracking-widest">
+            <p>&copy; 2026 Photofilms Group. All rights reserved.</p>
+            <p>Boston, MA</p>
+        </div>
+    </footer>
+
+</body>
+</html>
